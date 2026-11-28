@@ -52,12 +52,32 @@ p6df::modules::vscode::aliases::init() {
 ######################################################################
 #<
 #
+# Function: p6df::modules::vscode::external::brews()
+#
+#>
+######################################################################
+p6df::modules::vscode::external::brews() {
+
+  p6df::core::homebrew::cli::brew::install --cask visual-studio-code
+
+  p6_return_void
+}
+
+######################################################################
+#<
+#
 # Function: p6df::modules::vscode::langs()
 #
 #  Environment:	 P6_DFZ_VSCODE_SANDBOX_NAME
 #>
 ######################################################################
 p6df::modules::vscode::langs() {
+
+  if p6_string_blank "$P6_DFZ_VSCODE_PROFILE"; then
+    p6_msg "vscode: no profile active, skipping sandboxes (run p6df::core::modules::profile::on <profile> first)"
+    p6_return_void
+    return
+  fi
 
   p6df::modules::vscode::sandbox::create cdk      "Kimbie Dark"         vscode shell git github aws eslint js playwright
   p6df::modules::vscode::sandbox::create go       "Tomorrow Night Blue" vscode shell git github go
