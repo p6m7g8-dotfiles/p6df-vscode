@@ -53,6 +53,7 @@ TODO: Add a short summary of this module.
     - _module
     - _dir
 - `p6df::modules::vscode::deps()`
+- `p6df::modules::vscode::external::brews()`
 - `p6df::modules::vscode::langs()`
 - `p6df::modules::vscode::mcp()`
 - `p6df::modules::vscode::profile::off()`
