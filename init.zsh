@@ -155,7 +155,7 @@ p6df::modules::vscode::vscodes() {
   p6df::modules::vscode::extension::install ryu1kn.partial-diff                       # partialDiff.enableTelemetry: false || Compare selections or clipboard
 
   #  p6df::modules::vscode::extension::install thundra.thundra-debugger
-  #  p6df::modules::vscode::extension::install Tyriar.lorem-ipsu
+  #  p6df::modules::vscode::extension::install Tyriar.lorem-ipsum
 
   p6_return_void
 }
