@@ -210,6 +210,7 @@ EOF
   p6_return_void
 }
 
+# shellcheck disable=2329
 ######################################################################
 #<
 #
@@ -272,6 +273,3 @@ p6df::modules::vscode::prompt::system() {
 
   p6_return_str "$str"
 }
-
-
-# shellcheck disable=2329
